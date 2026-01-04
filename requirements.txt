@@ -1,0 +1,3 @@
+aiogram==3.13.1
+mistralai==1.0.0  # ← Официальный SDK Mistral
+python-dotenv==1.0.1
